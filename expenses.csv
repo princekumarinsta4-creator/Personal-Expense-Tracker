@@ -1,0 +1,101 @@
+Expense_ID,Date,Category,Description,Amount,Payment_Mode
+1,2026-03-12,Health,Medicine,202,UPI
+2,2026-06-23,Transport,Bus,519,Cash
+3,2026-01-08,Entertainment,Games,230,Cash
+4,2026-06-04,Transport,Bus,2169,Cash
+5,2026-06-29,Entertainment,Movies,2761,Credit Card
+6,2026-03-13,Transport,Metro,2513,Cash
+7,2026-04-19,Education,Books,2959,Debit Card
+8,2026-03-28,Shopping,Clothes,981,Cash
+9,2026-04-02,Food,Groceries,496,Debit Card
+10,2026-04-28,Entertainment,Games,277,Cash
+11,2026-03-17,Bills,Electricity,2361,Debit Card
+12,2026-01-18,Entertainment,Movies,2985,Cash
+13,2026-01-21,Health,Medicine,1285,UPI
+14,2026-03-13,Education,Books,1656,Credit Card
+15,2026-04-05,Health,Doctor,766,Debit Card
+16,2026-06-29,Transport,Cab,1193,Cash
+17,2026-05-17,Entertainment,Subscription,800,UPI
+18,2026-03-11,Transport,Metro,1654,UPI
+19,2026-02-28,Health,Doctor,329,Cash
+20,2026-03-10,Education,Courses,1743,Cash
+21,2026-02-24,Transport,Cab,1388,Credit Card
+22,2026-02-06,Bills,Mobile Recharge,1979,Debit Card
+23,2026-05-18,Transport,Bus,2399,Debit Card
+24,2026-05-30,Health,Fitness,1854,Credit Card
+25,2026-05-11,Shopping,Clothes,666,Credit Card
+26,2026-02-09,Food,Restaurant,549,UPI
+27,2026-06-02,Education,Stationery,1829,Cash
+28,2026-04-30,Bills,Internet,2540,Debit Card
+29,2026-01-30,Entertainment,Movies,2886,Debit Card
+30,2026-01-29,Education,Stationery,1493,Debit Card
+31,2026-01-01,Bills,Electricity,1958,Debit Card
+32,2026-01-28,Entertainment,Movies,2179,Debit Card
+33,2026-06-05,Education,Stationery,2179,UPI
+34,2026-05-19,Transport,Metro,761,Cash
+35,2026-01-05,Entertainment,Games,2101,Cash
+36,2026-01-15,Shopping,Shoes,1080,UPI
+37,2026-05-05,Entertainment,Movies,450,Cash
+38,2026-02-02,Education,Stationery,615,Credit Card
+39,2026-05-16,Entertainment,Movies,1185,Credit Card
+40,2026-02-21,Transport,Cab,2925,Debit Card
+41,2026-04-06,Bills,Mobile Recharge,2761,Credit Card
+42,2026-03-05,Entertainment,Games,595,UPI
+43,2026-05-31,Food,Groceries,186,UPI
+44,2026-01-19,Entertainment,Movies,129,Cash
+45,2026-03-26,Transport,Bus,228,Cash
+46,2026-06-21,Entertainment,Movies,1240,Credit Card
+47,2026-05-27,Transport,Cab,641,Credit Card
+48,2026-02-18,Transport,Metro,1767,Cash
+49,2026-04-01,Food,Snacks,1865,Credit Card
+50,2026-06-22,Bills,Internet,321,Cash
+51,2026-01-28,Food,Groceries,1489,UPI
+52,2026-04-25,Transport,Bus,2296,UPI
+53,2026-04-29,Bills,Electricity,1240,UPI
+54,2026-05-21,Education,Books,1915,Cash
+55,2026-01-04,Food,Snacks,2314,Cash
+56,2026-04-15,Education,Books,781,Credit Card
+57,2026-01-16,Bills,Electricity,1742,UPI
+58,2026-03-09,Bills,Electricity,1699,Credit Card
+59,2026-05-23,Shopping,Shoes,2953,Credit Card
+60,2026-02-25,Transport,Bus,1315,Cash
+61,2026-01-16,Entertainment,Subscription,2320,Debit Card
+62,2026-05-03,Food,Restaurant,2492,UPI
+63,2026-02-17,Food,Snacks,428,Cash
+64,2026-03-02,Entertainment,Movies,2865,Credit Card
+65,2026-05-29,Food,Snacks,1108,Cash
+66,2026-06-18,Entertainment,Movies,1817,Debit Card
+67,2026-03-22,Shopping,Clothes,2843,UPI
+68,2026-06-21,Shopping,Shoes,636,Debit Card
+69,2026-01-03,Bills,Internet,397,Credit Card
+70,2026-01-19,Entertainment,Subscription,509,UPI
+71,2026-03-31,Entertainment,Games,642,Cash
+72,2026-02-10,Transport,Metro,1267,Credit Card
+73,2026-03-19,Education,Stationery,2981,Cash
+74,2026-06-19,Health,Fitness,1326,Cash
+75,2026-01-28,Transport,Metro,572,UPI
+76,2026-02-23,Shopping,Shoes,2577,Debit Card
+77,2026-03-09,Transport,Cab,2697,Credit Card
+78,2026-06-12,Shopping,Clothes,478,Credit Card
+79,2026-01-01,Education,Courses,280,Debit Card
+80,2026-03-09,Education,Books,2709,UPI
+81,2026-06-30,Health,Doctor,2359,Credit Card
+82,2026-01-20,Entertainment,Movies,558,UPI
+83,2026-05-30,Entertainment,Movies,1612,UPI
+84,2026-03-20,Bills,Electricity,271,Debit Card
+85,2026-02-23,Education,Books,1565,UPI
+86,2026-05-24,Health,Medicine,1548,Credit Card
+87,2026-03-02,Entertainment,Subscription,733,UPI
+88,2026-01-07,Education,Books,1788,UPI
+89,2026-06-21,Health,Doctor,1786,UPI
+90,2026-01-28,Shopping,Clothes,2972,Credit Card
+91,2026-02-26,Education,Books,2027,UPI
+92,2026-03-20,Education,Courses,1532,UPI
+93,2026-02-19,Transport,Bus,2803,Credit Card
+94,2026-03-13,Shopping,Shoes,384,Debit Card
+95,2026-06-23,Health,Fitness,1737,Debit Card
+96,2026-02-15,Food,Restaurant,1169,Debit Card
+97,2026-04-22,Food,Restaurant,2543,Debit Card
+98,2026-06-05,Health,Doctor,1887,Cash
+99,2026-03-07,Bills,Mobile Recharge,878,Cash
+100,2026-05-14,Health,Doctor,106,UPI
